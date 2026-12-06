@@ -1,16 +1,26 @@
-import { capabilityPillars, techStackGroups } from '../data/portfolioData';
+import { capabilityPillars, productionRigorPillars, techStackGroups } from '../data/portfolioData';
 
 export default function Capabilities() {
   return (
     <section id="capabilities" className="section">
       <div className="container">
         <div className="section-header">
-          <div className="section-kicker">01 / Engineering Capabilities</div>
-          <h2 className="section-title">Full-Lifecycle Ownership from UI to AI Orchestration</h2>
+          <div className="section-kicker">01 / Engineering Rigor &amp; Capabilities</div>
+          <h2 className="section-title">From Problem Definition to Production Reliability</h2>
           <p className="section-subtitle">
-            Focused on reliable, maintainable systems—connecting real-time React applications, stateful LLM &amp; RAG
-            pipelines, relational database performance, and containerized delivery.
+            Taking AI agents beyond prototypes—combining LangGraph supervisor graphs, FastMCP tool servers,
+            DeepEval regression suites, Langfuse telemetry, and multi-tenant security guardrails.
           </p>
+        </div>
+
+        <div className="rigor-grid">
+          {productionRigorPillars.map((item) => (
+            <article key={item.id} className="rigor-card">
+              <span className="rigor-metric">{item.metric}</span>
+              <h3 className="rigor-title">{item.title}</h3>
+              <p className="rigor-desc">{item.description}</p>
+            </article>
+          ))}
         </div>
 
         <div className="pillars-grid">
@@ -34,7 +44,7 @@ export default function Capabilities() {
         </div>
 
         <div className="stack-panel">
-          <h3 className="stack-panel-title">Production Technology Matrix</h3>
+          <h3 className="stack-panel-title">Technical Stack Matrix</h3>
           <div className="stack-rows">
             {techStackGroups.map((group) => (
               <div key={group.category} className="stack-row">

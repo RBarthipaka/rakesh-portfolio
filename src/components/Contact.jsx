@@ -8,10 +8,10 @@ export default function Contact({ onOpenResume }) {
         <div className="contact-card">
           <div>
             <div className="section-kicker">04 / Contact</div>
-            <h2 className="contact-title">Let&apos;s Build Production AI &amp; Full-Stack Systems</h2>
+            <h2 className="contact-title">Hiring for Agentic AI or LLM Systems?</h2>
             <p className="contact-desc">
-              Available for Senior Full-Stack, GenAI, and AI Systems Engineering discussions. Reach out directly via
-              email, phone, or LinkedIn, or export an ATS-ready PDF copy of my resume.
+              Available for Agentic AI Engineer, GenAI Systems, and Senior AI/Python Engineering interviews.
+              Reach out directly via email, phone, or LinkedIn, or export an ATS-ready PDF resume.
             </p>
             <div className="contact-actions">
               <a href={`mailto:${profile.email}`} className="btn btn-primary">

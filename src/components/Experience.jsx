@@ -8,8 +8,8 @@ export default function Experience() {
           <div className="section-kicker">03 / Career &amp; Credentials</div>
           <h2 className="section-title">Professional Experience</h2>
           <p className="section-subtitle">
-            3+ years progressing from product UI/UX foundations to end-to-end engineering ownership across enterprise
-            AI, conversational BI, data pipelines, and cloud deployments.
+            3+ years building production AI agent systems, LangGraph &amp; FastMCP orchestrators, RAG pipelines,
+            automated evaluation suites, and scalable FastAPI services at Covalense Global.
           </p>
         </div>
 

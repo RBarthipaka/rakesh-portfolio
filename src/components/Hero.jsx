@@ -22,8 +22,12 @@ export default function Hero({ onNavigate, onOpenResume }) {
           <div>
             <div className="status-pill">
               <span className="status-dot" aria-hidden="true" />
-              <span>{profile.role} • {profile.experienceSummary}</span>
+              <span>
+                {profile.role} • {profile.experienceSummary} • Covalense Global
+              </span>
             </div>
+
+            <div className="hero-subbar">{profile.roleSubtitle}</div>
 
             <h1 className="hero-title">
               {profile.headlineTop}
@@ -34,12 +38,12 @@ export default function Hero({ onNavigate, onOpenResume }) {
 
             <div className="hero-actions">
               <button type="button" className="btn btn-primary" onClick={() => onNavigate('projects')}>
-                Explore Production Systems
+                Explore AI Systems &amp; Case Studies
                 <ArrowRight size={15} />
               </button>
               <button type="button" className="btn btn-secondary" onClick={onOpenResume}>
                 <FileText size={15} />
-                Export Resume (PDF)
+                View &amp; Export Resume (PDF)
               </button>
             </div>
 
@@ -55,9 +59,9 @@ export default function Hero({ onNavigate, onOpenResume }) {
             </div>
           </div>
 
-          <aside className="arch-panel" aria-label="End-to-End Engineering Architecture">
+          <aside className="arch-panel" aria-label="Production AI Agent Blueprint">
             <div className="arch-panel-header">
-              <span>PRODUCTION SYSTEM ARCHITECTURE</span>
+              <span>PRODUCTION AI AGENT LIFECYCLE</span>
               <div className="arch-panel-dots" aria-hidden="true">
                 <span />
                 <span />

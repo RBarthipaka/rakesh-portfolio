@@ -3,8 +3,8 @@ import { FileText, Menu, X } from 'lucide-react';
 import { profile } from '../data/portfolioData';
 
 const NAV_ITEMS = [
-  { id: 'capabilities', label: 'Capabilities' },
-  { id: 'projects', label: 'Systems & Projects' },
+  { id: 'capabilities', label: 'AI Engineering' },
+  { id: 'projects', label: 'Production Systems' },
   { id: 'experience', label: 'Experience' },
   { id: 'contact', label: 'Contact' },
 ];

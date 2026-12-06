@@ -40,7 +40,7 @@ export default function ResumeModal({ isOpen, onClose }) {
               ATS-FRIENDLY RESUME PREVIEW
             </div>
             <h3 id="resume-modal-title" className="project-title" style={{ margin: 0 }}>
-              {profile.name} — Curriculum Vitae
+              {profile.name} — {profile.role}
             </h3>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
@@ -62,16 +62,16 @@ export default function ResumeModal({ isOpen, onClose }) {
         <div className="resume-paper">
           <h1>{profile.name}</h1>
           <p className="resume-sub">
-            {profile.role} ({profile.experienceSummary})
+            {profile.role} | {profile.roleSubtitle}
           </p>
           <div className="resume-contact-line">
-            {profile.location} • {profile.email} • {profile.phone} • LinkedIn: /in/rakesh-barthipaka-847119239
+            {profile.location} | {profile.phone} | {profile.email} | linkedin.com/in/rakesh-barthipaka-847119239
           </div>
 
           <h2>Professional Summary</h2>
           <p>{profile.summary}</p>
 
-          <h2>Core Technical Skills</h2>
+          <h2>Technical Skills</h2>
           <ul>
             {techStackGroups.map((group) => (
               <li key={group.category}>
@@ -85,7 +85,7 @@ export default function ResumeModal({ isOpen, onClose }) {
             <div key={`${job.company}-${job.period}`}>
               <div className="resume-job-head">
                 <span>
-                  {job.role} — {job.company}
+                  {job.role} | {job.company}
                 </span>
                 <span>
                   {job.period} | {job.location}
@@ -99,21 +99,30 @@ export default function ResumeModal({ isOpen, onClose }) {
             </div>
           ))}
 
-          <h2>Selected Enterprise Systems</h2>
-          <ul>
-            {projects.map((proj) => (
-              <li key={proj.id}>
-                <strong>{proj.title}:</strong> {proj.summary} ({proj.tech.slice(0, 5).join(', ')})
-              </li>
-            ))}
-          </ul>
+          <h2>Projects</h2>
+          {projects.map((proj) => (
+            <div key={proj.id} style={{ marginBottom: '10px' }}>
+              <div className="resume-job-head" style={{ marginTop: '6px' }}>
+                <span>{proj.title}</span>
+              </div>
+              <p style={{ margin: '2px 0 4px', fontSize: '12px', color: '#334155' }}>
+                <strong>Tech Stack:</strong> {proj.tech.join(', ')}
+              </p>
+              <ul style={{ marginTop: '2px' }}>
+                <li>{proj.summary}</li>
+              </ul>
+            </div>
+          ))}
 
-          <h2>Education</h2>
+          <h2>Education &amp; Languages</h2>
           {education.map((edu) => (
-            <p key={edu.degree}>
-              <strong>{edu.degree}</strong> — {edu.institution} ({edu.period})
+            <p key={edu.degree} style={{ margin: '4px 0' }}>
+              <strong>{edu.degree}</strong>, {edu.institution} ({edu.period})
             </p>
           ))}
+          <p style={{ margin: '4px 0 0' }}>
+            <strong>Languages:</strong> {profile.languages}
+          </p>
         </div>
       </div>
     </div>

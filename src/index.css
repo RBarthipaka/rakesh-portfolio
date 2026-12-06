@@ -368,6 +368,16 @@ button {
   color: transparent;
 }
 
+.hero-subbar {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-indigo-soft);
+  margin-bottom: 14px;
+}
+
 .hero-summary {
   margin: 0 0 28px;
   font-size: 17px;
@@ -470,6 +480,11 @@ button {
   background: rgba(99, 102, 241, 0.05);
 }
 
+.arch-layer-card--active {
+  border-color: var(--border-accent);
+  background: rgba(99, 102, 241, 0.08);
+}
+
 .arch-layer-top {
   display: flex;
   align-items: center;
@@ -549,6 +564,53 @@ button {
 .kpi-detail {
   font-size: 12.5px;
   color: var(--text-muted);
+}
+
+/* Production Rigor Highlight Strip */
+.rigor-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.rigor-card {
+  background: linear-gradient(180deg, rgba(18, 23, 35, 0.9), rgba(13, 17, 26, 0.92));
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  transition: border-color 180ms ease;
+}
+
+.rigor-card:hover {
+  border-color: var(--border-accent);
+}
+
+.rigor-metric {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  background: rgba(34, 211, 238, 0.08);
+  border: 1px solid rgba(34, 211, 238, 0.22);
+  padding: 3px 8px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.rigor-title {
+  margin: 0 0 6px;
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.rigor-desc {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.55;
 }
 
 /* Capabilities Grid */
@@ -744,6 +806,16 @@ button {
 .project-company {
   font-size: 12px;
   color: var(--text-dim);
+}
+
+.project-impact-pill {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.24);
+  color: #6ee7b7;
 }
 
 .project-title {
@@ -1179,7 +1251,8 @@ button {
     grid-template-columns: 1fr;
   }
 
-  .kpi-grid {
+  .kpi-grid,
+  .rigor-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -1221,7 +1294,8 @@ button {
 }
 
 @media (max-width: 520px) {
-  .kpi-grid {
+  .kpi-grid,
+  .rigor-grid {
     grid-template-columns: 1fr;
   }
 

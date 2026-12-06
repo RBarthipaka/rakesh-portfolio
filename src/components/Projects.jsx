@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowUpRight, Layers, X } from 'lucide-react';
 import { projects } from '../data/portfolioData';
 
-const CATEGORIES = ['All', 'Conversational BI', 'Agentic AI & RAG', 'Data & Reporting'];
+const CATEGORIES = ['All', 'Multi-Agent & MCP', 'RAG & Conversational BI', 'NLP & Matching'];
 
 export default function Projects() {
   const [selectedCategory, setSelectedCategory] = useState('All');
@@ -34,10 +34,10 @@ export default function Projects() {
       <div className="container">
         <div className="section-header">
           <div className="section-kicker">02 / Systems &amp; Case Studies</div>
-          <h2 className="section-title">Enterprise AI &amp; Full-Stack Deliveries</h2>
+          <h2 className="section-title">Production AI &amp; Multi-Agent Systems</h2>
           <p className="section-subtitle">
-            Selected production systems spanning enterprise conversational BI, LangGraph &amp; RAG orchestration,
-            embedding-powered SKU matching, and automated reporting pipelines.
+            Real-world enterprise agent architectures spanning LangGraph supervisor orchestration, FastMCP tool
+            servers, self-healing text-to-SQL, hybrid Qdrant + BM25 retrieval, and conversational BI.
           </p>
         </div>
 
@@ -65,7 +65,9 @@ export default function Projects() {
             <article key={project.id} className="project-card">
               <div className="project-meta">
                 <span className="project-domain">{project.domain}</span>
-                <span className="project-company">{project.company}</span>
+                {project.impactMetric && (
+                  <span className="project-impact-pill">{project.impactMetric}</span>
+                )}
               </div>
 
               <h3 className="project-title">{project.title}</h3>
